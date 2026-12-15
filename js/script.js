@@ -3,12 +3,12 @@
 // ---- EDIT HERE ----
 // Photo captions shown under each polaroid (order = photo 1..6)
 const PHOTO_CAPTIONS = [
-  "photo 1 💜",
-  "photo 2 💜",
-  "photo 3 💜",
-  "photo 4 💜",
-  "photo 5 💜",
-  "photo 6 💜",
+  "Keep it cool para astig😎",
+  "Me not see (≖_≖)",
+  "🙂",
+  "Kaon kay gamiton〽️",
+  "☘️",
+  "👨‍👩‍👧‍👦",
 ];
 // --------------------
 
