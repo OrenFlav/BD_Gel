@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday! 🎂💜</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Quicksand:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Floating balloons background -->
+    <div class="balloon-field" aria-hidden="true"></div>
+
+    <!-- Floating stickers background -->
+    <div class="sticker-field" aria-hidden="true"></div>
+
+    <!-- Confetti canvas -->
+    <canvas id="confetti" aria-hidden="true"></canvas>
+
+    <!-- ===== SCENE 1: THE CAKE ===== -->
+    <section class="scene hero" id="hero">
+      <div class="cake-wrap" id="cakeWrap">
+        <svg
+          id="cake"
+          class="cake"
+          viewBox="0 0 260 240"
+          role="img"
+          aria-label="Birthday cake"
+        >
+          <!-- plate -->
+          <ellipse
+            class="c-part c-plate"
+            cx="130"
+            cy="222"
+            rx="105"
+            ry="14"
+            fill="#E9DFF7"
+          />
+          <!-- bottom layer -->
+          <g class="c-part c-layer1">
+            <rect
+              x="45"
+              y="168"
+              width="170"
+              height="48"
+              rx="12"
+              fill="#7C3AED"
+            />
+            <path
+              d="M45 180 Q57 166 70 180 Q82 166 95 180 Q107 166 120 180 Q132 166 145 180 Q157 166 170 180 Q182 166 195 180 Q207 166 215 180 L215 176 Q215 168 206 168 L54 168 Q45 168 45 176 Z"
+              fill="#F3EEFB"
+            />
+            <circle cx="80" cy="200" r="5" fill="#C4B5FD" />
+            <circle cx="130" cy="204" r="5" fill="#C4B5FD" />
+            <circle cx="180" cy="200" r="5" fill="#C4B5FD" />
+          </g>
+          <!-- top layer -->
+          <g class="c-part c-layer2">
+            <rect
+              x="68"
+              y="122"
+              width="124"
+              height="46"
+              rx="12"
+              fill="#9F67FA"
+            />
+            <path
+              d="M68 134 Q79 120 91 134 Q103 120 116 134 Q128 120 141 134 Q153 120 166 134 Q178 120 192 134 L192 130 Q192 122 183 122 L77 122 Q68 122 68 130 Z"
+              fill="#F3EEFB"
+            />
+            <circle cx="100" cy="152" r="4.5" fill="#DDD1FA" />
+            <circle cx="130" cy="155" r="4.5" fill="#DDD1FA" />
+            <circle cx="160" cy="152" r="4.5" fill="#DDD1FA" />
+          </g>
+          <!-- candles -->
+          <g class="c-part c-candles">
+            <g class="candle">
+              <rect
+                x="88"
+                y="84"
+                width="9"
+                height="40"
+                rx="4.5"
+                fill="#C4B5FD"
+              />
+              <rect
+                x="88"
+                y="84"
+                width="9"
+                height="10"
+                rx="4.5"
+                fill="#A78BFA"
+              />
+              <g class="flame">
+                <ellipse cx="92.5" cy="72" rx="6" ry="10" fill="#FFD166" />
+                <ellipse cx="92.5" cy="75" rx="3" ry="5.5" fill="#FFF3D6" />
+              </g>
+            </g>
+            <g class="candle">
+              <rect
+                x="126"
+                y="76"
+                width="9"
+                height="48"
+                rx="4.5"
+                fill="#DDD1FA"
+              />
+              <rect
+                x="126"
+                y="76"
+                width="9"
+                height="10"
+                rx="4.5"
+                fill="#C4B5FD"
+              />
+              <g class="flame">
+                <ellipse cx="130.5" cy="64" rx="6" ry="10" fill="#FFD166" />
+                <ellipse cx="130.5" cy="67" rx="3" ry="5.5" fill="#FFF3D6" />
+              </g>
+            </g>
+            <g class="candle">
+              <rect
+                x="164"
+                y="84"
+                width="9"
+                height="40"
+                rx="4.5"
+                fill="#C4B5FD"
+              />
+              <rect
+                x="164"
+                y="84"
+                width="9"
+                height="10"
+                rx="4.5"
+                fill="#A78BFA"
+              />
+              <g class="flame">
+                <ellipse cx="168.5" cy="72" rx="6" ry="10" fill="#FFD166" />
+                <ellipse cx="168.5" cy="75" rx="3" ry="5.5" fill="#FFF3D6" />
+              </g>
+            </g>
+          </g>
+        </svg>
+        <div class="burst-emojis" id="burstEmojis" aria-hidden="true"></div>
+      </div>
+
+      <!-- EDIT: change her name here -->
+      <h1 class="hero-title">
+        Hapi Birtdi, <span id="friendName">Gel</span>! 🎂💜
+      </h1>
+
+      <button class="explode-btn" id="explodeBtn" type="button">
+        press to putokan mo ako
+      </button>
+      <p class="hero-hint">tap the button… BILISAN MOOOOOO.....😱</p>
+    </section>
+
+    <!-- ===== SCENE 2: THE MESSAGE (hidden until explosion) ===== -->
+    <section class="scene message-scene hidden" id="messageScene">
+      <div class="message-card">
+        <div class="message-sticker" aria-hidden="true">(✧0✧)</div>
+        <h2>a little note from me</h2>
+        <!-- EDIT: change your personal message here -->
+        <p class="message-text">
+          Happy birthday gel mabuhay ka hangat gusto mo. 💜
+        </p>
+        <p class="message-sign">— Orange Flavor ✨</p>
+      </div>
+    </section>
+
+    <!-- ===== SCENE 3: THE PHOTOS (hidden until explosion) ===== -->
+    <section class="scene photos-scene hidden" id="photosScene">
+      <h2 class="photos-title">Mga panahon na hayop kapa📸</h2>
+      <div class="photo-grid" id="photoGrid"></div>
+    </section>
+
+    <!-- ===== SCENE 4: THE NOTE ===== -->
+    <footer class="scene secret-note hidden" id="secretNote">
+      <p>🔒 please don't share to anyone — for your eyes only 👀</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
